@@ -1,0 +1,24 @@
+{
+  "_comment": "Storefront list. Add one object per PASS pack, in display order. pdf is a file name inside docs/site/pdf/. Packs excluded from the site: ks3-science-cells, ks2-maths-equivalent-fractions (checker REJECT, withdrawn).",
+  "tip_link": "#REPLACE-WITH-TIP-OR-PAID-LINK",
+  "packs": [
+    {
+      "slug": "ks2-y4-times-tables-12",
+      "title": "Times Tables to 12 × 12: Year 4 Printable Practice Pack",
+      "key_stage": "KS2 (Year 4)",
+      "price": "Free",
+      "description": "64 one-mark questions on Year 4 times tables and division facts, across 8 printable A4 sheets, with an answer key for teachers.",
+      "pdf": "ks2-y4-times-tables-12.pdf",
+      "checker_verdict": "PASS"
+    },
+    {
+      "slug": "ks2-y4-fractions-equivalence",
+      "title": "Equivalent Fractions: Year 4 Printable Practice Pack",
+      "key_stage": "KS2 (Year 4)",
+      "price": "Free",
+      "description": "Printable Year 4 practice on equivalent fractions across 8 A4 sheets, with an answer key for teachers.",
+      "pdf": "ks2-y4-fractions-equivalence.pdf",
+      "checker_verdict": "PASS"
+    }
+  ]
+}
